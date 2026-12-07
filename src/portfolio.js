@@ -335,7 +335,7 @@ const clubPositions = {
       role: "Database Executive",
       company: "CT Compufest",
       companylogo: require("./assets/images/ctsc.jpg"),
-      date: "June 2025 - August 2025",
+      date: "June 2025 - August 2026",
       desc: "Database executive for CT Compufest.",
       descBullets: [
         "Built and organized event registration datasets.",
@@ -362,16 +362,18 @@ const bigProjects = {
   subtitle: "Some big project that helped me to grow",
   projects: [
     {
-      image: require("./assets/images/logo.png"),
-      projectName: "Cool City",
-      projectDesc: ["Developed an interactive web platform to spread awareness about the Urban Heat Island (UHI) effect and promote sustainable urban planning",
-        "Integrated dynamic heatmap visualizations using Ventusky weather maps to display real-time urban temperature, wind, and environmental data.",
-        "A real-time chatbot assistant further enhances user engagement by answering climate-related queries and guiding navigation"],
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://cool-city.netlify.app/"
-        }
+  image: require("./assets/images/logo.png"),
+  projectName: "NAZAR",
+  projectDesc: [
+    "Developed an IoT-based smart blind stick to assist visually impaired individuals with real-time obstacle detection, water detection, and fall monitoring.",
+    "Integrated ESP32, LiDAR, IR, water sensors, and MPU6050 to detect obstacles and potential hazards, providing instant feedback through vibration and audio alerts.",
+    "Built an Android application using Kotlin and Firebase for real-time monitoring, emergency alerts, and multilingual accessibility support."
+  ],
+  footerLink: [
+    {
+      name: "Visit Github",
+      url: "https://github.com/sheikhwasimuddin/Nazar"
+    }
         //  you can add extra buttons here.
       ]
     },
@@ -387,25 +389,28 @@ const bigProjects = {
         {
           name: "Visit Website",
           url: "https://medicaliot.netlify.app/"
+        },
+        {
+          name: "View Paper",
+          url:"https://doi-doi.org/101555/ijrpa.6442"
         }
         // you can add extra buttons here.
       ]
     },{
-      image: require("./assets/images/datasnaps.png"),
-      projectName: "DataSnaps",
-      projectDesc: [
-        "Developed a user-friendly web application for creating and managing online forms and surveys, enabling seamless data collection and analysis.",
-        " Developed an interface for creating online forms and surveys similar to Google Forms.",
-        "Enabled response collection, form control, and required field management.",
-      ],
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://datasnaps.onrender.com/"
-        }
-        // you can add extra buttons here.
-      ]
+  image: require("./assets/images/bachat.jpg"),
+  projectName: "Bachat",
+  projectDesc: [
+    "Developed an AI-powered personal finance management web application to help users track expenses, manage budgets, and monitor savings.",
+    "Integrated Generative AI capabilities to provide intelligent financial insights, personalized suggestions, and spending analysis.",
+    "Designed a responsive interface for managing transactions and leveraging AI-driven recommendations to support smarter financial decisions."
+  ],
+  footerLink: [
+    {
+      name: "Visit Website",
+      url: "https://mybachat.netlify.app/"
     }
+  ]
+}
 
   ],
   display: true // Set false to hide this section, defaults to true
