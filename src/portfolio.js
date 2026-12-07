@@ -397,7 +397,7 @@ const bigProjects = {
         // you can add extra buttons here.
       ]
     },{
-  image: require("./assets/images/bachat.jpg"),
+  image: require("./assets/images/bachat.png"),
   projectName: "Bachat",
   projectDesc: [
     "Developed an AI-powered personal finance management web application to help users track expenses, manage budgets, and monitor savings.",
