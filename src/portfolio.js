@@ -103,16 +103,16 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fas fa-database"
     },
     {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
+      skillName: "IoT",
+      fontAwesomeClassname: "fas fa-microchip"
     },
     {
       skillName: "C",
       fontAwesomeClassname: "fas fa-code"
     },
     {
-      skillName: "R",
-      fontAwesomeClassname: "fab fa-r-project"
+      skillName: "Solidity",
+      fontAwesomeClassname: "fas fa-cubes"
     },
     {
       skillName: "python",
@@ -150,12 +150,15 @@ https://fontawesome.com/icons?d=gallery */
     fontAwesomeClassname: "fas fa-network-wired"
     },
     {
-    skillName: "Raspberry Pi",
-    fontAwesomeClassname: "fab fa-raspberry-pi"
+    skillName: "GitHub",
+    fontAwesomeClassname: "fab fa-github"
     },
     {
       skillName: "Figma",
       fontAwesomeClassname: "fab fa-figma"
+    },{
+      skillName: "Ethereum",
+      fontAwesomeClassname: "fab fa-ethereum"
     },
     {
       skillName: "Git",
@@ -181,7 +184,7 @@ const educationInfo = {
         "Majors In IoT",
         "Minors In Cloud",
         "Co-Head In Design In CTSC",
-        "Co-Head In Database In Yash 26.0 And TechFest(CT-2025)",
+        "Co-Head In Database In Yash 26.0 And TechFest(CT-2025,CT-2026)",
         "Database Member At GFG YCCE",
       ],
       website: "https://www.ycce.edu"
@@ -199,7 +202,7 @@ const educationInfo = {
       website: "https://burgessenglish.com/"
     },
     {
-      schoolName: "St.Xaviers High School, Bilaspur, Chhattisgarh",
+      schoolName: "St.Xavier's High School, Bilaspur, Chhattisgarh",
       logo: require("./assets/images/xavier.png"),
       subHeader: "Primary And Secondary Education",
       duration: "April 2008 - June 2021",
@@ -226,11 +229,11 @@ const techStack = {
     },
     {
       Stack: "Backend",
-      progressPercentage: "70%"
+      progressPercentage: "73%"
     },
     {
       Stack: "Programming",
-      progressPercentage: "60%"
+      progressPercentage: "65%"
     }
   ],
   displayCodersrank: true // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
