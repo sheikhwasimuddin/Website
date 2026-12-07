@@ -68,6 +68,10 @@
 
 /* Media Query */
 @media (max-width: 1380px), (max-width: 768px) {
+  .contact-div-main {
+    flex-wrap: wrap;
+  }
+
   .contact-title {
     font-size: 56px;
     font-weight: 400;
@@ -97,5 +101,9 @@
 
   .contact-image-div {
     justify-content: center;
+  }
+
+  .contact-image-div > img {
+    width: min(250px, 80%);
   }
 }
